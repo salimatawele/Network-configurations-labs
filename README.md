@@ -1,8 +1,5 @@
 # Networking and Linux Administration Projects
 Collection of Cisco networking configurations and practical labs covering VLANs, dynamic routing protocols, EtherChannel, switching, and network infrastructure concepts.
-from pathlib import Path
-
-content = """# Network Configuration Lab
 
 ## 1. Project Overview
 
@@ -113,3 +110,10 @@ Through this project, I developed practical skills in:
 This project demonstrates the configuration of an enterprise network infrastructure using Cisco technologies, with a focus on network availability, connectivity, and security.
 
 ---
+# Author
+
+**Salimata WELE**
+
+Telecommunications & IT Student
+Networking & Cybersecurity
+
